@@ -1,0 +1,71 @@
+EQUAL VOICE — Combined Website + Live Data Dashboard
+=====================================================
+
+FILES
+- index.html            Homepage (existing features retained)
+- take-action.html      Take Action page (existing features retained)
+- live-data.html        New live gender equality data dashboard
+- css/styles.css        Shared styling plus responsive dashboard styles
+- js/main.js            Existing shared interactions, theme toggle, sounds and page features
+- js/live-data.js       New World Bank and UN SDG API integration
+- assets/               Existing image assets + equal-voice-sdg5.gif (5 s looping hero animation, 960x540)
+
+HOW TO OPEN
+1. Extract the ZIP and keep the folder structure intact.
+2. Open index.html in a modern browser.
+3. Use the navigation to visit Live Data or Take Action.
+4. An internet connection is required for Chart.js and live API data.
+
+LIVE DATA FEATURES
+- Global, Singapore and country-specific views.
+- Historical World Bank indicator charts.
+- Country-to-country comparisons.
+- UN SDG indicator 5.5.1 retrieval attempt.
+- Definitions, observation years and source links.
+- No fabricated fallback statistics: unavailable values are labelled as unavailable.
+
+DATA INDICATORS
+- Female labour-force participation: SL.TLF.CACT.FE.ZS
+- Male labour-force participation: SL.TLF.CACT.MA.ZS
+- Women in national parliament: SG.GEN.PARL.ZS
+- Tertiary enrolment gender parity: SE.ENR.TERT.FM.ZS
+
+IMPORTANT DATA NOTES
+- "Live" means the page requests the latest available observations from the providers.
+  Gender statistics are not necessarily updated in real time.
+- Observation year and retrieval date are shown separately.
+- Different indicators can have different latest years and country coverage.
+- The UN SDG API may change response formats or temporarily be unavailable.
+- If an API request is blocked by browser/CORS policy, try serving this folder through
+  a local development server (rather than opening the HTML as file://).
+- Chart.js is loaded from jsDelivr, so chart rendering requires internet access.
+- The dashboard is an educational project and is not an official UN product.
+
+EXISTING FEATURES RETAINED
+- EQ logo and rotating orbit prompts
+- Existing homepage sections, scenarios, Q&A and pledge
+- Take Action initiatives, filters and checklist
+- Existing branding, dark mode, sounds, animations and responsive layout
+
+HERO BACKGROUND ANIMATION (v0.4.3)
+- assets/equal-voice-sdg5.gif plays behind the homepage hero, dimmed (CSS filter + gradient), with the
+  headline, EQ logo and buttons overlaid. It is silent, 5 seconds, and loops seamlessly.
+- Pause/play button sits at the bottom-left of the hero. Paused = the current frame is frozen.
+- Visitors with "reduce motion" enabled in their OS start paused on the first frame.
+- To adjust brightness, edit the brightness() values on .hero-gif in css/styles.css (section 5b).
+- To swap the animation, replace assets/equal-voice-sdg5.gif (keep the filename, or edit index.html).
+
+
+OFFLINE SUPPORT (v0.4.4)
+- A service worker caches the website shell and assets.
+- The Live Data dashboard saves successful World Bank indicator series in IndexedDB. If a request fails, it falls back to the last saved successful series for that country and indicator.
+- Offline figures are cached observations, not newly updated live data. A status message identifies cached data and its save time.
+- Service workers require HTTPS or localhost; opening HTML directly with file:// does not enable offline support.
+- Visit Live Data once while online so the Chart.js library can be cached for later offline use.
+
+AI TOOLS ACKNOWLEDGEMENT
+- Each page includes a footer card acknowledging AI assistance. Adjust the wording to accurately reflect the tools and contributions used.
+
+
+ACCESSIBILITY CONTRAST FOLLOW-UP (v0.4.6)
+- Dark-mode primary buttons now use #c82f1d with white text (5.41:1 contrast), and hover uses #a92514 (7.09:1). This specifically addresses the Explore now button flagged by the audit.

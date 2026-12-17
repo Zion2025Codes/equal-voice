@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EQUAL VOICE | Take Action</title>
+<meta name="description" content="Explore real initiatives advancing gender equality and simple everyday actions you can take.">
+<meta name="theme-color" content="#c82f1d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EQUAL VOICE | Take Action">
+<meta property="og:description" content="Explore real initiatives advancing gender equality and simple everyday actions you can take.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ef402d'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='white'%3EEQ%3C/text%3E%3C/svg%3E">
+<script>
+/* Set the theme before first paint to avoid a light-mode flash */
+(function(){var t=null;try{t=localStorage.getItem('equal-voice-theme')}catch(e){}
+if(t!=='dark'&&t!=='light')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.dataset.theme=t})();
+</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="action-page">
+<noscript><div class="noscript-note">The filters and checklist need JavaScript. All initiatives are still listed below.</div></noscript>
+<a class="skip" href="#main">Skip to content</a>
+<div class="goal-banner"><div class="wrap"><strong>UN SDG 5 — GENDER EQUALITY</strong><span>Achieve gender equality and empower all women and girls.</span></div></div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Equal Voice home">EQUAL <span>VOICE</span></a>
+    <nav class="site-nav" id="navigation" aria-label="Main navigation">
+      <a href="index.html#problem">The Problem</a>
+      <a href="index.html#myths">Myth vs Fact</a>
+      <a href="index.html#scenarios">Scenarios</a>
+      <a href="index.html#qa">Q&amp;A</a>
+      <a href="index.html#pledge">Pledge</a>
+      <a href="live-data.html" class="live-data-nav">Live Data ↗</a>
+      <a href="take-action.html" aria-current="page">Take Action ↗</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false"><span aria-hidden="true">☾</span> <span class="t-label">Dark mode</span></button>
+      <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<section class="hero page-hero">
+  <div class="wrap">
+    <div class="eyebrow fade-up">Small steps, shared progress</div>
+    <h1 class="fade-up">Turn awareness<br>into <span>action.</span></h1>
+    <p class="lead fade-up" style="max-width:760px">Gender equality advances through long-term work: changing policies, expanding access to education and technology, preventing violence, supporting leadership and sharing responsibility. Explore established initiatives and what they work toward.</p>
+  </div>
+</section>
+
+<section id="initiatives" style="padding-top:62px">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Real-world efforts</div>
+      <h2>Progress takes many forms.</h2>
+      <p>These are established programmes and partnerships. The images on the initiative cards are original illustrations, not documentary images of the named programmes.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filter initiatives by theme">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-filter="education" aria-pressed="false">Education</button>
+      <button class="chip" type="button" data-filter="safety" aria-pressed="false">Safety</button>
+      <button class="chip" type="button" data-filter="leadership" aria-pressed="false">Leadership</button>
+      <button class="chip" type="button" data-filter="shared" aria-pressed="false">Shared responsibility</button>
+    </div>
+    <p class="filter-status" id="filter-status" role="status" aria-live="polite"></p>
+
+    <div class="grid">
+      <article class="initiative" data-tags="leadership safety">
+        <figure class="card-media" data-alt="An intergenerational panel of diverse global leaders and activists in authentic dialogue on a modern stage.">
+          <img src="assets/initiative-panel.png" width="1200" height="800" loading="lazy" decoding="async" alt="Illustration of five panellists of different ages and backgrounds seated at a table on a conference stage, beneath a large screen reading 'Generation Equality Action Coalitions'.">
+        </figure>
+        <div class="body">
+          <span class="pill">Global partnership</span>
+          <h3>Generation Equality Action Coalitions</h3>
+          <p>Convened by UN Women, these partnerships bring together governments, civil society, international organizations and businesses. Their themes include gender-based violence, economic justice, climate justice, technology and feminist leadership.</p>
+          <a class="ext-link" href="https://forum.generationequality.org/index.php/action-coalitions" target="_blank" rel="noopener noreferrer">Explore the Action Coalitions <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+        </div>
+        <p class="caption">Original illustration · intergenerational partnership and dialogue</p>
+      </article>
+
+      <article class="initiative" data-tags="education">
+        <figure class="card-media" data-alt="A portrait of a young Kenyan girl beaming with pride as she writes in a notebook in a colorful classroom.">
+          <img src="assets/initiative-classroom.png" width="1200" height="800" loading="lazy" decoding="async" alt="Illustration of a smiling schoolgirl in a red school sweater writing in a notebook at her desk in a bright classroom, with classmates and a chalkboard behind her.">
+        </figure>
+        <div class="body">
+          <span class="pill">Education</span>
+          <h3>UNICEF girls’ education work</h3>
+          <p>UNICEF works with communities and governments to remove barriers to girls’ education, improve gender-responsive teaching, challenge stereotypes in learning materials and help disadvantaged students stay in school.</p>
+          <a class="ext-link" href="https://www.unicef.org/education/girls-education" target="_blank" rel="noopener noreferrer">Explore UNICEF’s education work <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+        </div>
+        <p class="caption">Original illustration · region-specific girls' education</p>
+      </article>
+
+      <article class="initiative" data-tags="shared leadership">
+        <figure class="card-media" data-alt="A smiling father in an ALLY t-shirt and his daughter building a modern STEM toy together">
+          <img src="assets/initiative-solar-allies.png" width="1200" height="800" loading="lazy" decoding="async" alt="Illustration of a smiling father in an 'ALLY' t-shirt and his daughter building a solar-powered toy car together at a kitchen counter.">
+        </figure>
+        <div class="body">
+          <span class="pill">Shared responsibility</span>
+          <h3>HeForShe</h3>
+          <p>Created by UN Women, HeForShe invites people—especially men and boys—to become partners in gender equality. It encourages practical allyship, shared responsibility and action against gender bias and discrimination.</p>
+          <a class="ext-link" href="https://www.heforshe.org/" target="_blank" rel="noopener noreferrer">Visit the HeForShe movement <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+        </div>
+        <p class="caption">Original illustration · shared responsibility and allyship</p>
+      </article>
+
+      <article class="initiative" data-tags="safety">
+        <figure class="card-media" data-alt="A low-angle shot looking up at two women safely waiting at a modern urban bus stop at night.">
+          <img src="assets/initiative-night-transit.png" width="1200" height="800" loading="lazy" decoding="async" alt="Illustration of two women waiting comfortably on a bench at a brightly lit bus stop at night, with community murals and a 'Safe streets for everyone' sign.">
+        </figure>
+        <div class="body">
+          <span class="pill">Safer public spaces</span>
+          <h3>Safe Cities and Safe Public Spaces</h3>
+          <p>UN Women’s global initiative works with local governments, transport providers, community groups and women’s organizations to prevent and respond to harassment and other forms of violence in public spaces.</p>
+          <a class="ext-link" href="https://www.unwomen.org/en/what-we-do/ending-violence-against-women/creating-safe-public-spaces" target="_blank" rel="noopener noreferrer">Learn about safe public spaces <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+        </div>
+        <p class="caption">Original illustration · urban safety and public space design</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="checklist-section">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div class="eyebrow">Everyday contribution</div>
+      <h2>What can we do?</h2>
+      <p>Large-scale programmes matter, and everyday choices help build the culture that makes change possible. Tick off what you’ve done; your progress is saved in this browser only.</p>
+    </div>
+    <div class="check-progress">
+      <div class="meter">
+        <div class="meter-text"><span id="check-text" aria-live="polite">0 of 6 done</span></div>
+        <div class="meter-bar" aria-hidden="true"><i id="check-bar"></i></div>
+      </div>
+      <button class="btn ghost small" type="button" id="check-reset">Reset</button>
+    </div>
+    <ul class="checklist" id="checklist">
+      <li class="check-item"><label><input type="checkbox" value="assumptions"><div><h3>Challenge assumptions</h3><p>Question stereotypes respectfully and avoid deciding what someone can do based on gender.</p></div></label></li>
+      <li class="check-item"><label><input type="checkbox" value="voices"><div><h3>Make room for every voice</h3><p>Listen, share credit and encourage fair participation in classrooms, teams and communities.</p></div></label></li>
+      <li class="check-item"><label><input type="checkbox" value="sources"><div><h3>Learn from reliable sources</h3><p>Read about policies and programmes, check evidence and share trustworthy information.</p></div></label></li>
+      <li class="check-item"><label><input type="checkbox" value="share-load"><div><h3>Share the load</h3><p>Offer to take on tasks at home, school or work that people often assume belong to one gender.</p></div></label></li>
+      <li class="check-item"><label><input type="checkbox" value="speak-up"><div><h3>Speak up kindly</h3><p>If you see unfair treatment, check in with the person affected or tell a trusted adult, teacher or manager.</p></div></label></li>
+      <li class="check-item"><label><input type="checkbox" value="explore"><div><h3>Explore an initiative</h3><p>Visit one of the programmes above and find one thing you could support or share.</p></div></label></li>
+    </ul>
+    <div class="check-done" id="check-done" role="status">Brilliant, you’ve done them all! <a href="index.html#pledge">Next: take the pledge →</a></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap reveal">
+    <div class="callout">
+      <div>
+        <h2>Equality is a shared effort.</h2>
+        <p>Explore the United Nations’ Sustainable Development Goal 5 and discover the targets behind the global commitment.</p>
+      </div>
+      <div class="actions" style="margin:0">
+        <a class="btn primary" href="https://sdgs.un.org/goals/goal5" target="_blank" rel="noopener noreferrer">Explore UN SDG 5 <span aria-hidden="true">↗</span><span class="sr-only">(opens in a new tab)</span></a>
+        <a class="btn secondary" href="index.html#pledge">Take the pledge →</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap foot"><a class="brand" href="index.html">EQUAL <span>VOICE</span></a><p>Inspired by UN Sustainable Development Goal 5: Gender Equality.</p><p>Respect. Opportunity. Equality.</p></div>
+  <div class="wrap ai-credit-card" aria-label="AI tools acknowledgement">
+    <span class="ai-credit-mark" aria-hidden="true">AI</span>
+    <div><strong>AI tools acknowledgement</strong><p>AI tools were used to support aspects of the research, planning, writing and development of this educational website. Content and implementation were reviewed and adapted for EQUAL VOICE.</p></div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="Back to top">↑</button>
+<script src="js/main.js" defer></script>
+</body>
+</html>

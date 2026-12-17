@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EQUAL VOICE | Live Gender Equality Data</title>
+<meta name="description" content="Explore global and Singapore gender equality indicators, historical trends and official data sources.">
+<meta name="theme-color" content="#c82f1d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ef402d'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='white'%3EEQ%3C/text%3E%3C/svg%3E">
+<script>
+(function(){var t=null;try{t=localStorage.getItem('equal-voice-theme')}catch(e){}
+if(t!=='dark'&&t!=='light')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.dataset.theme=t})();
+</script>
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js" defer></script>
+<script src="js/main.js" defer></script>
+<script src="js/live-data.js" defer></script>
+</head>
+<body class="live-data-page">
+<noscript><div class="noscript-note">This dashboard needs JavaScript and an internet connection to retrieve official data.</div></noscript>
+<a class="skip" href="#main">Skip to content</a>
+<div class="goal-banner"><div class="wrap"><strong>UN SDG 5 — GENDER EQUALITY</strong><span>Achieve gender equality and empower all women and girls.</span></div></div>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Equal Voice home">EQUAL <span>VOICE</span></a>
+    <nav class="site-nav" id="navigation" aria-label="Main navigation">
+      <a href="index.html#problem">The Problem</a>
+      <a href="index.html#myths">Myth vs Fact</a>
+      <a href="index.html#scenarios">Scenarios</a>
+      <a href="index.html#qa">Q&amp;A</a>
+      <a href="index.html#pledge">Pledge</a>
+      <a href="live-data.html" class="live-data-nav" aria-current="page">Live Data ↗</a>
+      <a href="take-action.html">Take Action ↗</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false"><span aria-hidden="true">☾</span> <span class="t-label">Dark mode</span></button>
+      <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<section class="hero data-hero">
+  <div class="wrap">
+    <div class="eyebrow fade-up">UN Sustainable Development Goal 5 · Evidence and progress</div>
+    <h1 class="fade-up">The state of<br><em>gender equality.</em></h1>
+    <p class="lead data-intro fade-up">Explore the latest available official indicators for the world and Singapore. Compare countries, follow changes over time and check where each statistic comes from.</p>
+    <div class="actions fade-up">
+      <a class="btn primary" href="#dashboard">Explore the data <span aria-hidden="true">↓</span></a>
+      <a class="btn secondary" href="#sources">View data sources</a>
+    </div>
+    <p class="note fade-up" style="margin-top:16px">Note: An active internet connection is required to retrieve and display live data from official sources.</p>
+  </div>
+</section>
+
+<section class="dashboard-section alt" id="dashboard">
+ <div class="wrap reveal">
+  <div class="section-head">
+    <div class="eyebrow">Explore the evidence</div>
+    <h2>Global progress. Local perspective.</h2>
+    <p>Choose a view to explore. Figures are retrieved from official data services when available; observation years may differ between indicators.</p>
+  </div>
+  <div class="dashboard-toolbar">
+    <div class="mode-tabs" role="group" aria-label="Geographical view">
+      <button class="mode-tab" type="button" data-mode="global" aria-pressed="true">Global</button>
+      <button class="mode-tab" type="button" data-mode="singapore" aria-pressed="false">Singapore</button>
+      <button class="mode-tab" type="button" data-mode="compare" aria-pressed="false">Compare</button>
+    </div>
+    <div class="control-group">
+      <div class="data-select"><label for="indicator-select">Indicator</label>
+        <select id="indicator-select">
+          <option value="female-lfp">Female labour-force participation</option>
+          <option value="male-lfp">Male labour-force participation</option>
+          <option value="parliament">Women in national parliament</option>
+          <option value="education">Tertiary enrolment gender parity</option>
+        </select>
+      </div>
+      <div class="data-select" id="country-control"><label for="country-select">Country</label>
+        <select id="country-select">
+          <option value="SG">Singapore</option><option value="US">United States</option><option value="JP">Japan</option><option value="AU">Australia</option><option value="GB">United Kingdom</option><option value="IN">India</option><option value="ZA">South Africa</option><option value="BR">Brazil</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="stat-grid" aria-live="polite">
+    <article class="stat-card"><div class="stat-label" id="stat-label-1">Selected indicator</div><div class="stat-value" id="stat-value-1">Loading…</div><div class="stat-meta" id="stat-meta-1">Retrieving latest observation</div></article>
+    <article class="stat-card"><div class="stat-label" id="stat-label-2">Previous observation</div><div class="stat-value" id="stat-value-2">—</div><div class="stat-meta" id="stat-meta-2">For historical context</div></article>
+    <article class="stat-card"><div class="stat-label">Data availability</div><div class="stat-value" id="stat-value-3">—</div><div class="stat-meta" id="stat-meta-3">Source and observation coverage</div></article>
+  </div>
+
+  <div class="panel" style="margin-top:18px">
+    <div class="panel-head">
+      <div><h3 id="trend-title">Historical progress</h3><p id="trend-subtitle">Annual observations from the selected official indicator.</p></div>
+      <span class="status-line" id="api-status" role="status"><i class="status-dot" id="status-dot"></i><span id="status-text">Connecting to data sources…</span></span>
+    </div>
+    <div class="chart-wrap"><canvas id="trend-chart" role="img" aria-label="Historical gender equality indicator chart"></canvas></div>
+    <p class="chart-note" id="chart-note">No values are invented or interpolated. Gaps in the source series remain gaps.</p>
+  </div>
+ </div>
+</section>
+
+<section class="dashboard-section" id="comparison">
+ <div class="wrap reveal">
+  <div class="section-head">
+    <div class="eyebrow">Compare countries</div>
+    <h2>How do countries compare?</h2>
+    <p>Compare the same indicator and observation period across two countries. The latest available year may differ, so check the year labels before drawing conclusions.</p>
+  </div>
+  <div class="panel">
+   <div class="dashboard-toolbar" style="margin-top:0">
+    <div class="data-select"><label for="compare-indicator">Comparison indicator</label>
+     <select id="compare-indicator">
+      <option value="female-lfp">Female labour-force participation</option>
+      <option value="male-lfp">Male labour-force participation</option>
+      <option value="parliament">Women in national parliament</option>
+      <option value="education">Tertiary enrolment gender parity</option>
+     </select>
+    </div>
+    <div class="data-select"><label for="country-a">Country A</label>
+     <select id="country-a"><option value="SG">Singapore</option><option value="US">United States</option><option value="JP">Japan</option><option value="AU">Australia</option><option value="GB">United Kingdom</option><option value="IN">India</option><option value="ZA">South Africa</option><option value="BR">Brazil</option></select>
+    </div>
+    <div class="data-select"><label for="country-b">Country B</label>
+     <select id="country-b"><option value="WLD">World</option><option value="SG">Singapore</option><option value="US">United States</option><option value="JP">Japan</option><option value="AU">Australia</option><option value="GB">United Kingdom</option><option value="IN">India</option><option value="ZA">South Africa</option><option value="BR">Brazil</option></select>
+    </div>
+   </div>
+   <div class="compare-grid">
+    <div class="compare-result"><span id="compare-name-a">Singapore</span><strong id="compare-value-a">—</strong><small id="compare-year-a">Awaiting data</small></div>
+    <div class="compare-result"><span id="compare-name-b">World</span><strong id="compare-value-b">—</strong><small id="compare-year-b">Awaiting data</small></div>
+   </div>
+   <div class="chart-wrap" style="margin-top:22px"><canvas id="compare-chart" role="img" aria-label="Country comparison chart"></canvas></div>
+   <p class="chart-note" id="compare-note">Comparison uses each location's latest available observation. Years are shown separately.</p>
+  </div>
+ </div>
+</section>
+
+<section class="dashboard-section alt" id="definitions">
+ <div class="wrap reveal">
+  <div class="section-head">
+   <div class="eyebrow">Read the numbers carefully</div>
+   <h2>Definitions and context.</h2>
+   <p>Gender equality is multidimensional. These indicators measure specific aspects of it, not the whole lived experience of gender.</p>
+  </div>
+  <div class="definition-list">
+   <details><summary>Female / male labour-force participation rate</summary><p>The percentage of the relevant female or male population aged 15 and above that is economically active (employed or seeking work). This is not a measure of equal pay, job quality or representation.</p></details>
+   <details><summary>Proportion of seats held by women in national parliaments</summary><p>The percentage of seats in national parliaments held by women. It measures political representation, not the full range of decision-making power.</p></details>
+   <details><summary>Gender parity index in tertiary enrolment</summary><p>The ratio of female to male gross enrolment ratios in tertiary education. A value of 1 indicates parity in this specific measure; it does not establish equality in course choice, completion or educational experience.</p></details>
+   <details><summary>Observation year vs retrieval date</summary><p>The observation year is when the underlying statistic applies. The retrieval date is when this website requested the data. A recently retrieved statistic can still describe an earlier year.</p></details>
+  </div>
+  <p class="data-footnote" style="margin-top:18px">Many international datasets classify observations as female and male. These categories are used in the source datasets and do not represent every gender identity or experience. Definitions and coverage can differ by country and reporting system.</p>
+ </div>
+</section>
+
+<section class="dashboard-section" id="sources">
+ <div class="wrap reveal">
+  <div class="section-head">
+   <div class="eyebrow">Transparency matters</div>
+   <h2>Data sources.</h2>
+   <p>Figures are fetched directly from these providers when their services are available. Open the original source to inspect methodology, metadata and other indicators.</p>
+  </div>
+  <div class="source-list">
+   <article class="source-item"><h3>World Bank Gender Data</h3><p>Historical country-level series used for labour-force participation, parliamentary representation and tertiary enrolment parity.</p><a href="https://genderdata.worldbank.org/" target="_blank" rel="noopener noreferrer">World Bank Gender Data Portal ↗</a></article>
+   <article class="source-item"><h3>World Bank Indicators API</h3><p>Machine-readable indicator observations, country codes, years and values. The dashboard requests the latest available observations and historical series.</p><a href="https://datahelpdesk.worldbank.org/knowledgebase/articles/889392-about-the-indicators-api-documentation" target="_blank" rel="noopener noreferrer">API documentation ↗</a></article>
+  </div>
+  <p class="data-footnote" style="margin-top:18px">Last retrieved by this browser: <strong id="retrieved-at">Not yet retrieved</strong>. The data providers determine how often each indicator is updated. This dashboard checks for the latest published observations; it does not imply that statistics are collected in real time.</p>
+ </div>
+</section>
+
+<section class="dashboard-section alt">
+ <div class="wrap reveal">
+  <div class="data-cta">
+   <div><h2>Numbers show where change is needed.</h2><p>Explore practical ways to support fairer opportunities and treatment.</p></div>
+   <div class="actions" style="margin:0"><a class="btn primary" href="take-action.html">Explore Take Action ↗</a><a class="btn secondary" href="index.html">Back to home</a></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="index.html">EQUAL <span>VOICE</span></a><p>Inspired by UN Sustainable Development Goal 5: Gender Equality.</p><p>Respect. Opportunity. Equality.</p></div>
+  <div class="wrap ai-credit-card" aria-label="AI tools acknowledgement">
+    <span class="ai-credit-mark" aria-hidden="true">AI</span>
+    <div><strong>AI tools acknowledgement</strong><p>AI tools were used to support aspects of the research, planning, writing and development of this educational website. Content and implementation were reviewed and adapted for EQUAL VOICE.</p></div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="Back to top">↑</button>
+</body>
+</html>

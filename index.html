@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EQUAL VOICE | Gender Equality Starts With Us</title>
+<meta name="description" content="EQUAL VOICE — learn, challenge stereotypes and take action for gender equality.">
+<meta name="theme-color" content="#c82f1d">
+<meta property="og:type" content="website">
+<meta property="og:title" content="EQUAL VOICE | Gender Equality Starts With Us">
+<meta property="og:description" content="Learn, challenge stereotypes and take action for gender equality. Inspired by UN SDG 5.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23ef402d'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='800' font-size='30' text-anchor='middle' fill='white'%3EEQ%3C/text%3E%3C/svg%3E">
+<script>
+/* Set the theme before first paint to avoid a light-mode flash */
+(function(){var t=null;try{t=localStorage.getItem('equal-voice-theme')}catch(e){}
+if(t!=='dark'&&t!=='light')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.dataset.theme=t})();
+</script>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="home-page">
+<noscript><div class="noscript-note">Some interactive features (scenarios, Q&amp;A and the pledge card) need JavaScript. The rest of the site works without it.</div></noscript>
+<a class="skip" href="#main">Skip to content</a>
+<div class="goal-banner"><div class="wrap"><strong>UN SDG 5 — GENDER EQUALITY</strong><span>Achieve gender equality and empower all women and girls.</span></div></div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="Equal Voice home">EQUAL <span>VOICE</span></a>
+    <nav class="site-nav" id="navigation" aria-label="Main navigation">
+      <a href="#problem">The Problem</a>
+      <a href="#myths">Myth vs Fact</a>
+      <a href="#scenarios">Scenarios</a>
+      <a href="#qa">Q&amp;A</a>
+      <a href="#pledge">Pledge</a>
+      <a href="live-data.html" class="live-data-nav">Live Data ↗</a>
+      <a href="take-action.html">Take Action ↗</a>
+    </nav>
+    <div class="nav-tools">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false"><span aria-hidden="true">☾</span> <span class="t-label">Dark mode</span></button>
+      <button class="menu-btn" id="menu" type="button" aria-expanded="false" aria-controls="navigation">Menu</button>
+    </div>
+  </div>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+<section class="hero hero-media-on" id="home">
+  <div class="hero-media" aria-hidden="true">
+    <img class="hero-gif" id="hero-gif" src="assets/equal-voice-sdg5.gif" alt="" width="960" height="540" decoding="async" fetchpriority="high">
+    <canvas class="hero-gif-still" id="hero-still" hidden></canvas>
+    <div class="hero-dim"></div>
+  </div>
+  <button class="hero-toggle" id="hero-toggle" type="button" aria-pressed="false" aria-label="Pause background animation">
+    <svg class="ico-pause" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><rect x="6" y="5" width="4.2" height="14" rx="1.3"/><rect x="13.8" y="5" width="4.2" height="14" rx="1.3"/></svg>
+    <svg class="ico-play" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2z"/></svg>
+  </button>
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow fade-up">UN Sustainable Development Goal 5</div>
+      <h1 class="fade-up">Every voice.<br><em>Equal value.</em></h1>
+      <p class="lead fade-up">Gender should never decide what someone can learn, achieve or become. Discover how stereotypes and inequality affect people—and how we can create change together.</p>
+      <div class="actions fade-up">
+        <a class="btn primary" href="#problem">Explore now <span aria-hidden="true">→</span></a>
+        <a class="btn secondary" href="#pledge">Make a pledge</a>
+      </div>
+    </div>
+    <div class="hero-art">
+      <div class="orbit-wrap" role="img" aria-label="The Equal Voice symbol surrounded by the messages: equal rights, break stereotypes, every voice matters, equal opportunity, respect for all, empower everyone">
+        <div class="orb" aria-hidden="true"><strong>EQ</strong></div>
+        <div class="orbit-ring" aria-hidden="true">
+          <div class="orbit-item" style="--a:0deg"><span class="orbit-label">Equal rights</span></div>
+          <div class="orbit-item" style="--a:60deg"><span class="orbit-label">Break stereotypes</span></div>
+          <div class="orbit-item" style="--a:120deg"><span class="orbit-label">Every voice matters</span></div>
+          <div class="orbit-item" style="--a:180deg"><span class="orbit-label">Equal opportunity</span></div>
+          <div class="orbit-item" style="--a:240deg"><span class="orbit-label">Respect for all</span></div>
+          <div class="orbit-item" style="--a:300deg"><span class="orbit-label">Empower everyone</span></div>
+        </div>
+      </div>
+      <div class="hero-caption">Respect is for everyone · #EqualVoice</div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="problem">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div class="eyebrow">Understand the issue</div>
+      <h2>The problem is bigger than one person.</h2>
+      <p>Gender inequality can shape everyday experiences—in classrooms, workplaces, homes and communities. It affects people of all genders, though its forms and impacts can differ.</p>
+    </div>
+    <div class="cards">
+      <article class="card"><div class="icon" aria-hidden="true">🧩</div><h3>Gender stereotypes</h3><p>Assumptions about how people should behave, look or what they are good at can limit choices and confidence.</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">⚖️</div><h3>Discrimination</h3><p>Unfair treatment based on gender can prevent people from feeling safe, respected or included.</p></article>
+      <article class="card"><div class="icon" aria-hidden="true">🚪</div><h3>Unequal opportunities</h3><p>Barriers to education, leadership, fair pay and decision-making can keep people from reaching their potential.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="myths">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div class="eyebrow">Challenge assumptions</div>
+      <h2>Myth vs Fact</h2>
+      <p>Questioning stereotypes is one way to make room for people to define themselves. Read each statement, then reveal the fact.</p>
+    </div>
+    <div class="myth-toolbar">
+      <p class="myth-count" id="myth-count" aria-live="polite">0 of 6 facts revealed</p>
+      <button class="btn ghost small" id="myth-all" type="button">Reveal all</button>
+    </div>
+    <div class="myth-grid">
+      <article class="myth-card">
+        <h3 class="myth-q">“Some subjects are naturally for boys or girls.”</h3>
+        <button class="myth-toggle" type="button" aria-expanded="false" aria-controls="m1"><span class="t">Reveal the fact</span> <span class="chev" aria-hidden="true">▾</span></button>
+        <div class="myth-panel" id="m1"><div>
+          <div class="myth-compare">
+            <div class="myth-side is-myth"><b>Myth</b>Interests or abilities are limited by gender.</div>
+            <div class="myth-side is-fact"><b>Fact</b>People of every gender can explore any subject or field.</div>
+          </div>
+          <p class="myth-explain">Interests and abilities vary from person to person. Encouragement, access and practice help everyone develop skills.</p>
+        </div></div>
+      </article>
+      <article class="myth-card">
+        <h3 class="myth-q">“Leadership is better suited to one gender.”</h3>
+        <button class="myth-toggle" type="button" aria-expanded="false" aria-controls="m2"><span class="t">Reveal the fact</span> <span class="chev" aria-hidden="true">▾</span></button>
+        <div class="myth-panel" id="m2"><div>
+          <div class="myth-compare">
+            <div class="myth-side is-myth"><b>Myth</b>Only one gender has the qualities needed to lead.</div>
+            <div class="myth-side is-fact"><b>Fact</b>Good leadership comes in many forms.</div>
+          </div>
+          <p class="myth-explain">Leadership depends on skills, experience and actions—not gender. Fair opportunities help different voices contribute.</p>
+        </div></div>
+      </article>
+      <article class="myth-card">
+        <h3 class="myth-q">“Caregiving is only one gender’s responsibility.”</h3>
+        <button class="myth-toggle" type="button" aria-expanded="false" aria-controls="m3"><span class="t">Reveal the fact</span> <span class="chev" aria-hidden="true">▾</span></button>
+        <div class="myth-panel" id="m3"><div>
+          <div class="myth-compare">
+            <div class="myth-side is-myth"><b>Myth</b>Care and household tasks should automatically fall to one gender.</div>
+            <div class="myth-side is-fact"><b>Fact</b>Care is a shared human responsibility.</div>
+          </div>
+          <p class="myth-explain">People of every gender can nurture, support families and contribute at home. Responsibilities can be shared fairly.</p>
+        </div></div>
+      </article>
+      <article class="myth-card">
+        <h3 class="myth-q">“People should be paid differently because of their gender.”</h3>
+        <button class="myth-toggle" type="button" aria-expanded="false" aria-controls="m4"><span class="t">Reveal the fact</span> <span class="chev" aria-hidden="true">▾</span></button>
+        <div class="myth-panel" id="m4"><div>
+          <div class="myth-compare">
+            <div class="myth-side is-myth"><b>Myth</b>Gender is a fair reason to value the same work differently.</div>
+            <div class="myth-side is-fact"><b>Fact</b>Equal work deserves fair, transparent pay.</div>
+          </div>
+          <p class="myth-explain">Pay decisions should be based on role, skills, experience and performance—not gender.</p>
+        </div></div>
+      </article>
+      <article class="myth-card">
+        <h3 class="myth-q">“Only women experience gender stereotypes.”</h3>
+        <button class="myth-toggle" type="button" aria-expanded="false" aria-controls="m5"><span class="t">Reveal the fact</span> <span class="chev" aria-hidden="true">▾</span></button>
+        <div class="myth-panel" id="m5"><div>
+          <div class="myth-compare">
+            <div class="myth-side is-myth"><b>Myth</b>Gender stereotypes affect only one group of people.</div>
+            <div class="myth-side is-fact"><b>Fact</b>Stereotypes can restrict people of every gender.</div>
+          </div>
+          <p class="myth-explain">The barriers and effects can differ, but everyone benefits when people can make choices without restrictive expectations.</p>
+        </div></div>
+      </article>
+      <article class="myth-card">
+        <h3 class="myth-q">“A person’s gender determines how emotionally strong they are.”</h3>
+        <button class="myth-toggle" type="button" aria-expanded="false" aria-controls="m6"><span class="t">Reveal the fact</span> <span class="chev" aria-hidden="true">▾</span></button>
+        <div class="myth-panel" id="m6"><div>
+          <div class="myth-compare">
+            <div class="myth-side is-myth"><b>Myth</b>People should hide or show emotions based on gender.</div>
+            <div class="myth-side is-fact"><b>Fact</b>Everyone deserves space to express emotions.</div>
+          </div>
+          <p class="myth-explain">Emotions and resilience are human experiences. Support, empathy and wellbeing matter to people of all genders.</p>
+        </div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="scenarios">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div class="eyebrow">Think it through</div>
+      <h2>Real-life scenarios</h2>
+      <p>Choose the response you think would help create a fairer situation. After each choice you’ll see why the best response works.</p>
+    </div>
+    <div class="scenario-area">
+      <div class="scenario-side">
+        <div class="meter">
+          <div class="meter-text"><span id="meter-text" aria-live="polite">0 of 5 completed</span></div>
+          <div class="meter-bar" aria-hidden="true"><i id="meter-bar"></i></div>
+        </div>
+        <div class="scenario-list" id="scenario-list" role="group" aria-label="Choose a scenario">
+          <button class="scenario-btn" type="button" data-scenario="0" aria-pressed="true"><span>01 · A group project</span><span class="tick">✓ Done</span></button>
+          <button class="scenario-btn" type="button" data-scenario="1" aria-pressed="false"><span>02 · A hiring decision</span><span class="tick">✓ Done</span></button>
+          <button class="scenario-btn" type="button" data-scenario="2" aria-pressed="false"><span>03 · Sharing responsibilities</span><span class="tick">✓ Done</span></button>
+          <button class="scenario-btn" type="button" data-scenario="3" aria-pressed="false"><span>04 · Choosing a school activity</span><span class="tick">✓ Done</span></button>
+          <button class="scenario-btn" type="button" data-scenario="4" aria-pressed="false"><span>05 · Speaking up in a meeting</span><span class="tick">✓ Done</span></button>
+        </div>
+      </div>
+      <article class="scenario-detail" id="scenario-detail">
+        <div id="scenario-normal">
+          <div class="eyebrow" id="scenario-number">Scenario 01</div>
+          <h3 id="scenario-title">Whose idea gets heard?</h3>
+          <p id="scenario-text">During a class project, one student’s suggestions are repeatedly overlooked, while another student receives praise for repeating the same ideas.</p>
+          <div class="scenario-question" id="scenario-question">What could you do?</div>
+          <div class="choice-list" id="choice-list"></div>
+          <div class="choice-feedback" id="choice-feedback" role="status" aria-live="polite"></div>
+          <div class="scenario-actions" id="scenario-actions"></div>
+        </div>
+        <div class="summary" id="scenario-summary" hidden>
+          <div class="eyebrow">All scenarios complete</div>
+          <h3>Your summary</h3>
+          <div class="summary-score" id="summary-score">0 / 5</div>
+          <p id="summary-text"></p>
+          <div class="actions">
+            <button class="btn ghost small" type="button" id="summary-restart">Start over</button>
+            <a class="btn primary small" href="#pledge">Take the pledge →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="qa" id="qa">
+  <div class="wrap reveal">
+    <div class="section-head">
+      <div class="eyebrow">Learn and reflect</div>
+      <h2>Equality Q&amp;A</h2>
+      <p>Have a question about gender equality? Pick a suggested question or type your own for a short, educational starting point.</p>
+    </div>
+    <form class="qa-box" id="qa-form">
+      <p class="eyebrow" style="margin:0 0 10px">Suggested questions</p>
+      <div class="chips" id="qa-chips">
+        <button class="chip" type="button" aria-pressed="false">What is gender equality?</button>
+        <button class="chip" type="button" aria-pressed="false">How do I challenge a stereotype?</button>
+        <button class="chip" type="button" aria-pressed="false">How can I help at school?</button>
+        <button class="chip" type="button" aria-pressed="false">What makes a workplace fair?</button>
+        <button class="chip" type="button" aria-pressed="false">How do I be more inclusive?</button>
+        <button class="chip" type="button" aria-pressed="false">Why does sharing chores matter?</button>
+      </div>
+      <label for="question">Or ask your own question</label>
+      <textarea id="question" placeholder="E.g. How can I challenge a gender stereotype at school?"></textarea>
+      <div class="actions"><button class="btn primary" type="submit">Get an answer</button></div>
+      <div class="qa-answer" id="answer"></div>
+      <div class="sr-only" id="answer-live" role="status" aria-live="polite"></div>
+      <p class="note">These are built-in educational answers, not a live AI model. For personal or serious concerns, speak with a trusted adult or a qualified support service.</p>
+    </form>
+  </div>
+</section>
+
+<section class="alt" id="pledge">
+  <div class="wrap reveal">
+    <div class="pledge-panel">
+      <div>
+        <div class="eyebrow">Make equality a daily practice</div>
+        <h2>One voice can help create change.</h2>
+        <p>Commit to treating everyone with respect and fairness, challenging stereotypes and supporting equal opportunities regardless of gender.</p>
+        <p class="pledge-quote">My pledge: I will listen, include, respect and speak up when I see unfair treatment.</p>
+        <p class="next-step"><a class="btn secondary" href="take-action.html">See real initiatives you can support →</a></p>
+      </div>
+      <div>
+        <form class="pledge-form" id="pledge-form">
+          <label class="field" for="pledge-name">Name (optional)</label>
+          <input type="text" id="pledge-name" name="name" autocomplete="name" maxlength="40" placeholder="Your name">
+          <label class="check-row"><input type="checkbox" id="pledge-check" required><span>I pledge to treat people of all genders with respect, fairness and dignity.</span></label>
+          <button class="btn primary" type="submit">I take the pledge</button>
+          <p class="note">This site does not collect or store your information. Your card is made on your own device.</p>
+          <div class="pledge-result" id="pledge-result">
+            <p class="success" id="pledge-success" tabindex="-1" role="status">Thank you for supporting equality. Your commitment matters!</p>
+            <canvas id="pledge-canvas" width="1200" height="630" role="img" aria-label="Your pledge card"></canvas>
+            <div class="actions">
+              <button class="btn primary small" type="button" id="pledge-download">Download card</button>
+              <button class="btn ghost small" type="button" id="pledge-share">Share</button>
+            </div>
+            <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+
+<section class="bottom-cta" aria-labelledby="bottom-cta-title">
+  <div class="wrap reveal">
+    <div class="bottom-cta-panel">
+      <div>
+        <div class="eyebrow">Ready to make a difference?</div>
+        <h2 id="bottom-cta-title">Turn equal voice into action.</h2>
+        <p>Explore real-world initiatives and simple ways to support gender equality in your community.</p>
+      </div>
+      <a class="btn primary" href="take-action.html">Visit the Take Action page <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap foot"><a class="brand" href="index.html">EQUAL <span>VOICE</span></a><p>Inspired by UN Sustainable Development Goal 5: Gender Equality.</p><p>Respect. Opportunity. Equality.</p></div>
+  <div class="wrap ai-credit-card" aria-label="AI tools acknowledgement">
+    <span class="ai-credit-mark" aria-hidden="true">AI</span>
+    <div><strong>AI tools acknowledgement</strong><p>AI tools were used to support aspects of the research, planning, writing and development of this educational website. Content and implementation were reviewed and adapted for EQUAL VOICE.</p></div>
+  </div>
+</footer>
+<button class="back-top" id="back-top" type="button" aria-label="Back to top">↑</button>
+<script src="js/main.js" defer></script>
+</body>
+</html>
